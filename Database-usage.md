@@ -12,7 +12,7 @@ Database constructor takes in 4 parameters of type string:
 
 
 
-**Inserting data**
+### Inserting data
 
 InsertData() function inserts new data into the database and takes 3/4 parameters:
 
