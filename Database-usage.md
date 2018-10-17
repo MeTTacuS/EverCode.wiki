@@ -5,6 +5,7 @@ Database constructor takes in 4 parameters of type string:
 -database name
 
 **Inserting data**
+
 InsertData() function inserts new data into the database and takes 3/4 parameters:
 -id (int)
 -name (string)
