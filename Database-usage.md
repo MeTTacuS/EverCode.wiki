@@ -1,4 +1,4 @@
-**Construction**
+#Construction
 
 Database constructor takes in 4 parameters of type string:
 
